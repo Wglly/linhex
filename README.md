@@ -1,8 +1,21 @@
-<p align="center"><img src="docs/images/linhex-logo.png" width="112" alt="LinHex logo"></p>
+<p align="center"><img src="docs/images/linhex-logo.png" width="104" alt="LinHex logo"></p>
 
-# LinHex
+<h1 align="center">LinHex</h1>
 
-**A Material Design 3 disk and partition manager for Linux** · Rust + egui · Arch / Debian / Fedora
+<p align="center">
+  <b>English</b> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Wglly/linhex/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Wglly/linhex/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Wglly/linhex/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Wglly/linhex?label=release&amp;color=2ea44f"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/Wglly/linhex?label=license&amp;color=2ea44f"></a>
+  <img alt="Rust 1.85+" src="https://img.shields.io/badge/rust-1.85%2B-orange?logo=rust&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/platform-Linux-2f6f3e?logo=linux&amp;logoColor=white">
+  <img alt="Material Design 3" src="https://img.shields.io/badge/UI-Material%20Design%203-6750A4">
+</p>
+
+<p align="center"><strong>A Material Design 3 disk and partition manager for Linux</strong><br>Rust + egui · Arch / Debian / Fedora</p>
 
 LinHex is an independent, MIT-licensed take on the everyday DiskGenius workflows: disk and
 partition overview, GPT/MBR inspection, create/delete/format, raw image backup and restore,

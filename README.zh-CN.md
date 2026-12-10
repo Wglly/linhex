@@ -1,8 +1,21 @@
-<p align="center"><img src="docs/images/linhex-logo.png" width="112" alt="LinHex logo"></p>
+<p align="center"><img src="docs/images/linhex-logo.png" width="104" alt="LinHex logo"></p>
 
-# LinHex
+<h1 align="center">LinHex</h1>
 
-**面向 Linux 的 Material Design 3 磁盘与分区管理器** · Rust + egui · Arch / Debian / Fedora
+<p align="center">
+  <a href="README.md">English</a> · <b>简体中文</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Wglly/linhex/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Wglly/linhex/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Wglly/linhex/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Wglly/linhex?label=release&amp;color=2ea44f"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/Wglly/linhex?label=license&amp;color=2ea44f"></a>
+  <img alt="Rust 1.85+" src="https://img.shields.io/badge/rust-1.85%2B-orange?logo=rust&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/platform-Linux-2f6f3e?logo=linux&amp;logoColor=white">
+  <img alt="Material Design 3" src="https://img.shields.io/badge/UI-Material%20Design%203-6750A4">
+</p>
+
+<p align="center"><strong>面向 Linux 的 Material Design 3 磁盘与分区管理器</strong><br>Rust + egui · Arch / Debian / Fedora</p>
 
 LinHex 是一个独立的开源磁盘工具，参考 DiskGenius 的常用工作流重新实现：磁盘与分区总览、GPT/MBR 分区表检查、创建/删除/格式化分区、整盘镜像备份恢复、SMART 健康读取、丢失分区签名扫描。界面与动画完全使用 Rust 绘制，遵循 Material Design 3 的颜色、圆角、层次与动效规范。
 
