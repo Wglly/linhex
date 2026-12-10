@@ -1,0 +1,10 @@
+/target
+/packaging/rpmbuild
+/packaging/arch/*.pkg.tar.zst
+/packaging/arch/src
+/packaging/arch/pkg
+/packaging/arch/linhex-*.tar.gz
+/packaging/*.deb
+*.log
+/dist
+/packaging/deb-root

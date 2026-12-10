@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=LinHex
+GenericName=Disk Manager
+Comment=Material Design 3 disk and partition manager for Linux
+Comment[zh_CN]=面向 Linux 的 Material Design 3 磁盘与分区管理器
+Exec=linhex
+Icon=linhex
+Terminal=false
+Categories=Utility;
+Keywords=disk;partition;format;smart;gpt;mbr;filesystem;磁盘;分区;
+StartupNotify=true

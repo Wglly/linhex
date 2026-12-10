@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>LinHex monochrome mark</title>
+  <desc>Single-colour LinHex mark: L inside a hexagon.</desc>
+  <path d="M256 78 L407 166 V346 L256 434 L105 346 V166 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M196 158 V298 Q196 334 232 334 H338"
+        fill="none" stroke="#FFFFFF" stroke-width="52"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="348" cy="198" r="15" fill="#FFFFFF"/>
+</svg>

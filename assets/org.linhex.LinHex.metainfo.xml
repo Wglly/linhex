@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.linhex.LinHex</id>
+  <name>LinHex</name>
+  <summary>Material Design 3 disk and partition manager</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>LinHex manages disks and partitions on Linux with a Material Design 3 interface written in Rust.</p>
+    <ul>
+      <li>Disk, partition and mount overview</li>
+      <li>GPT and MBR inspection with CRC verification</li>
+      <li>Create, delete and format partitions through pkexec</li>
+      <li>Raw image backup and restore</li>
+      <li>SMART health and lost-partition signature scan</li>
+    </ul>
+    <p>Writes are always performed by a small privileged helper after polkit authorization.</p>
+  </description>
+  <launchable type="desktop-id">linhex.desktop</launchable>
+  <url type="homepage">https://github.com/</url>
+  <developer id="org.linhex">
+    <name>LinHex contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.4.0" date="2026-12-10"/>
+  </releases>
+</component>

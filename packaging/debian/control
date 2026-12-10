@@ -1,0 +1,19 @@
+Source: linhex
+Section: utils
+Priority: optional
+Maintainer: LinHex contributors <linhex@example.invalid>
+Build-Depends: debhelper-compat (= 13), cargo, rustc, pkg-config,
+ libxkbcommon-dev, libwayland-dev, libgl1-mesa-dev
+Standards-Version: 4.7.0
+Homepage: https://example.invalid/linhex
+
+Package: linhex
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, util-linux, pkexec | policykit-1
+Recommends: smartmontools, e2fsprogs, btrfs-progs, xfsprogs, dosfstools,
+ exfatprogs, ntfs-3g, parted
+Description: Material Design 3 disk and partition manager
+ LinHex is a Rust desktop utility for inspecting disks and partitions,
+ creating, deleting and formatting partitions through pkexec, backing up
+ raw disk images, reading SMART health and scanning for lost partition
+ signatures.

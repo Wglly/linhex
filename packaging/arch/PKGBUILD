@@ -1,0 +1,41 @@
+# Maintainer: LinHex contributors
+pkgname=linhex
+pkgver=0.4.0
+pkgrel=1
+pkgdesc="Material Design 3 disk and partition manager for Linux"
+arch=('x86_64' 'aarch64')
+url="https://example.invalid/linhex"
+license=('MIT')
+depends=('util-linux' 'polkit' 'hicolor-icon-theme')
+makedepends=('rust' 'pkgconf' 'libxkbcommon' 'wayland' 'mesa')
+optdepends=(
+  'smartmontools: SMART health page'
+  'e2fsprogs: ext4 formatting'
+  'btrfs-progs: Btrfs formatting'
+  'xfsprogs: XFS formatting'
+  'dosfstools: FAT formatting'
+  'exfatprogs: exFAT formatting'
+  'ntfs-3g: NTFS formatting'
+  'parted: partprobe after table changes'
+)
+source=("$pkgname-$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cd "$srcdir/$pkgname-$pkgver"
+  export RUSTFLAGS="${RUSTFLAGS:-} --remap-path-prefix=$srcdir/$pkgname-$pkgver=/usr/src/$pkgname"
+  cargo build --release --locked
+}
+
+package() {
+  cd "$srcdir/$pkgname-$pkgver"
+  install -Dm755 target/release/linhex "$pkgdir/usr/bin/linhex"
+  install -Dm644 assets/linhex.desktop "$pkgdir/usr/share/applications/linhex.desktop"
+  install -Dm644 assets/linhex.svg \
+    "$pkgdir/usr/share/icons/hicolor/scalable/apps/linhex.svg"
+  install -Dm644 assets/linhex-256.png \
+    "$pkgdir/usr/share/icons/hicolor/256x256/apps/linhex.png"
+  install -Dm644 assets/org.linhex.LinHex.metainfo.xml \
+    "$pkgdir/usr/share/metainfo/org.linhex.LinHex.metainfo.xml"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
