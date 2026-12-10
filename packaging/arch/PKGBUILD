@@ -1,6 +1,6 @@
 # Maintainer: LinHex contributors
 pkgname=linhex
-pkgver=0.4.0
+pkgver=0.4.1
 pkgrel=1
 pkgdesc="Material Design 3 disk and partition manager for Linux"
 arch=('x86_64' 'aarch64')

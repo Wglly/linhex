@@ -27,7 +27,8 @@ A real port would require:
 
 1. Reimplementing NTFS/ext4/Btrfs/XFS metadata editors, including journal replay and
    case-insensitive name handling.
-2. A recovery engine with file carving, MFT/inode reconstruction and heuristics.
+2. A filesystem-aware recovery engine for original filenames and directory trees
+   (MFT/inode parsing); signature carving is already available in 0.4.
 3. Firmware-specific secure erase, NVMe namespaces, RAID/LVM/LUKS topology editing.
 4. Legal review: copying the original UI, strings, icons or algorithms is not permitted.
 

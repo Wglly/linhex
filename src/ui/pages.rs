@@ -2036,7 +2036,10 @@ impl LinHexApp {
                         "分区移动 / 无损调整大小",
                         "Moving / online resizing partitions",
                     ),
-                    self.t("文件级数据恢复与雕刻", "File-level recovery and carving"),
+                    self.t(
+                        "原始文件名 / 文件系统目录树恢复",
+                        "Original filenames / filesystem directory trees",
+                    ),
                     self.t(
                         "安全擦除 / TRIM / 磁盘克隆校验",
                         "Secure erase, TRIM, verified cloning",

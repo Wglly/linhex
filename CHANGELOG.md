@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.1 — 2026-12-10
+
+- Final monochrome LinHex mark used in the top bar, About page, window icon, desktop icon and
+  package hicolor assets; all green/mint logo variants removed.
+- Toolbox is the single entry point for the hex editor and file recovery scan; main rail trimmed
+  to six pages with “← Toolbox” breadcrumbs.
+- Corrected the About/docs status for signature carving and added screenshot redaction
+  (`LINHEX_REDACT=1`) so public documentation does not include hardware serial numbers.
+
 ## 0.4.0 — 2026-12-10
 
 - New File recovery page: choose a disk/partition and range, signature-carve files, and get

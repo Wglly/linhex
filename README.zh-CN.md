@@ -70,9 +70,9 @@ LinHex 是一个独立的开源磁盘工具，参考 DiskGenius 的常用工作�
 | MD3 视觉与动效 | ✅ | 28px 卡片圆角、18px 输入框、胶囊形按钮/标签、层级阴影；导航图标缩放/按压缩放、按钮悬浮提升、字段聚焦描边 |
 | 文件级扫盘恢复 | ✅ | 文件签名雕刻（JPEG/PNG/PDF/ZIP/RAR/7z/ELF/SQLite/MP3/MP4 等）；显示起始块、簇号、大小、置信度；点击查看详情并导出 |
 | 分区移动 / 无损调整大小 | ⛔ | 高风险，需要文件系统级实现，路线图 |
-| 文件级数据恢复 / 雕刻 | ⛔ | 需要独立恢复引擎 |
+| 原始文件名 / 文件系统目录树 | ⛔ | 当前为签名雕刻，原名需要 NTFS MFT / FAT 目录项 / ext inode 解析 |
 | 安全擦除 / TRIM / 克隆校验 | ⛔ | 路线图 |
-| 直接编辑块设备 | ⛔ | 十六进制编辑器仅编辑文件/镜像（≤256 MiB） |
+| 直接写入块设备 | ⛔ | 原始磁盘只读查看；编辑请使用镜像 |
 | LVM / LUKS / RAID 拓扑编辑 | ⛔ | 只读展示其挂载状态，不编辑 |
 | 启动修复 / 虚拟磁盘 | ⛔ | 不在本版本范围 |
 
@@ -80,9 +80,9 @@ LinHex 是一个独立的开源磁盘工具，参考 DiskGenius 的常用工作�
 
 `dist/` 目录包含可直接分发的构建结果（详见 `dist/SHA256SUMS`）：
 
-- `linhex-0.4.0-linux-x86_64.tar.gz` — 通用便携包（解压后 `sudo ./install.sh`）
-- `linhex_0.4.0_amd64.deb` — Debian/Ubuntu
-- `linhex-0.4.0-1-x86_64.pkg.tar.zst` — Arch 系
+- `linhex-0.4.1-linux-x86_64.tar.gz` — 通用便携包（解压后 `sudo ./install.sh`）
+- `linhex_0.4.1_amd64.deb` — Debian/Ubuntu
+- `linhex-0.4.1-1-x86_64.pkg.tar.zst` — Arch 系
 - `linhex` — 已编译的发布二进制
 
 ## 安装

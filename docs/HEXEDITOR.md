@@ -138,5 +138,6 @@ Arrows/Home/End/PgUp/PgDn       navigate; Shift extends
 ## Not implemented
 
 WinHex templates, scripts/macros, direct physical disk editing, sector maps, case-specific
-recovery signatures, file carving, and hashing algorithms beyond MD5/SHA-256. These are noted
-in the roadmap rather than silently omitted.
+directory-tree recovery (original filenames), templates/scripts and hashing algorithms beyond
+MD5/SHA-256. Signature carving lives on the separate File recovery page; these remaining items
+are noted in the roadmap rather than silently omitted.

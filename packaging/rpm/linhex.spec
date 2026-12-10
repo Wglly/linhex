@@ -1,5 +1,5 @@
 Name:           linhex
-Version:        0.4.0
+Version:        0.4.1
 Release:        1%{?dist}
 Summary:        Material Design 3 disk and partition manager
 License:        MIT

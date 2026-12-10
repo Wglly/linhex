@@ -42,8 +42,8 @@ The PKGBUILD expects a source tarball `linhex-$pkgver.tar.gz` in the same direct
 from the repository root:
 
 ```bash
-tar --exclude=target --exclude=.git -czf packaging/arch/linhex-0.4.0.tar.gz \
-  --transform 's,^,linhex-0.4.0/,' .
+tar --exclude=target --exclude=.git -czf packaging/arch/linhex-0.4.1.tar.gz \
+  --transform 's,^,linhex-0.4.1/,' .
 ```
 
 `sha256sums=('SKIP')` is intentional for local builds; replace it with the real checksum before
@@ -53,7 +53,7 @@ uploading to the AUR.
 
 ```bash
 ./packaging/build-deb.sh
-sudo dpkg -i packaging/linhex_0.4.0_amd64.deb
+sudo dpkg -i packaging/linhex_0.4.1_amd64.deb
 ```
 
 The script stages the binary, desktop file, icon, metainfo and license, then calls `dpkg-deb`.
@@ -63,7 +63,7 @@ It expects a release build in `target/release/linhex`.
 
 ```bash
 ./packaging/build-rpm.sh
-sudo dnf install packaging/rpmbuild/RPMS/x86_64/linhex-0.4.0-1.*.rpm
+sudo dnf install packaging/rpmbuild/RPMS/x86_64/linhex-0.4.1-1.*.rpm
 ```
 
 The spec uses the prebuilt binary (`%global debug_package %{nil}`) to avoid a second cargo run.
